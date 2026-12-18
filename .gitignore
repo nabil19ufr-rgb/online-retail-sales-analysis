@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code and other editors
+.vscode/
+.idea/
+
+# macOS and Windows clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Nothing in data/ or charts/ is ignored on purpose: raw_data.csv,
+# cleaned_data.csv and the five chart PNGs all belong in the repository.
